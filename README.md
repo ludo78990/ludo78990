@@ -1,16 +1,13 @@
-## Hi there 👋
+## About
 
-<!--
-**ludo78990/ludo78990** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web entrepreneur and SEO specialist based in Yvelines, France.
 
-Here are some ideas to get you started:
+Operating multiple online properties:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- E-commerce: [ElockStore](https://www.elockstore.com) (.com / .co.uk)
+- SEO consultancy: [SEO Yvelines](https://www.seoyvelines.fr)
+- Reviews: [Avisdejulie](https://www.avisdejulie.fr)
+- Reading libraries (18+): [HistoiresX](https://www.histoiresx.fr) / [ContoSX](https://www.contosx.br.com) / [StoriesX](https://storiesx.us) / [CuentosEroticos](https://www.cuentoseroticos.com.mx)
+- Resource sites: [E-Accessoires](https://www.e-accessoires.fr), [Borne-Tablette](https://www.borne-tablette.com), [NELEA](https://www.nelea.net)
+
+Full index: <https://ludo78990.github.io/>
